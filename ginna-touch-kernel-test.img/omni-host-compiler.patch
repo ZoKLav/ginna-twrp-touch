@@ -1,0 +1,13 @@
+--- a/config/BoardConfigKernel.mk
++++ b/config/BoardConfigKernel.mk
+@@ -141,8 +141,8 @@
+ else
+ KERNEL_HOST_TOOLCHAIN_ROOT := $(GCC_PREBUILTS)/host/x86_64-linux-glibc2.17-4.8/bin/x86_64-linux-
+ endif
+-KERNEL_MAKE_FLAGS += HOSTCC=$(KERNEL_HOST_TOOLCHAIN_ROOT)gcc
+-KERNEL_MAKE_FLAGS += HOSTCXX=$(KERNEL_HOST_TOOLCHAIN_ROOT)g++
++KERNEL_MAKE_FLAGS += HOSTCC="/usr/bin/gcc -B/usr/bin/"
++KERNEL_MAKE_FLAGS += HOSTCXX="/usr/bin/g++ -B/usr/bin/"
+ 
+ # Set the out dir for the kernel's O= arg
+ # This needs to be an absolute path, so only set this if the standard out dir isn't used

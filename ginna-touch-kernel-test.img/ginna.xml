@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="ginna-github" fetch="https://github.com/" />
+  <project name="TeamWin/android_device_motorola_ginna"
+           path="device/motorola/ginna"
+           remote="ginna-github"
+           revision="40c2e3a857dae285ac6e7d092de91658cd62e0aa"
+           upstream="refs/heads/android-10" />
+  <project name="ixmoe/android_kernel_motorola_sdm632"
+           path="kernel/motorola/sdm632"
+           remote="ginna-github"
+           revision="5c0333cbede0eb44917a57e75fcb6af593df05a8"
+           upstream="refs/heads/android-10_64_twrp" />
+</manifest>
